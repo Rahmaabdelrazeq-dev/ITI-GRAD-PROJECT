@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #data-table-print-area,
+  #data-table-print-area * {
+    visibility: visible !important;
+  }
+
+  #data-table-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bellShake {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: rotate(-10deg);
+  }
+
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.notification-dropdown {
+  animation: slideDown 0.3s ease-out;
+}
+
+.notification-item {
+  animation: fadeIn 0.3s ease-out;
+  transition: all 0.2s ease;
+}
+
+.notification-item:hover {
+  transform: translateX(-4px);
+}
+
+.bell-icon:hover {
+  animation: bellShake 0.5s ease-in-out;
+}
+
+.unread-badge {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.delete-btn {
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2) rotate(90deg);
+}

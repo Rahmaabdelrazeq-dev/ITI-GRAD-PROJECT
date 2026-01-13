@@ -1,0 +1,52 @@
+@layer base;
+@import "stream-chat-react/dist/css/v2/index.css"; /* Theme */
+.str-chat {
+  --str-chat__primary-color: #991b1b;
+  --str-chat__active-primary-color: #7f1d1d;
+  --str-chat__secondary-color: #460809;
+  --str-chat__danger-color: #991b1b;
+}
+.str-chat,
+.str-chat__container,
+.str-chat-channel {
+  height: 100%;
+  margin-top: 15px;
+}
+
+.str-chat__window {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+  width: 90vw !important;
+}
+.str-chat__thread {
+  width: 25vw !important;
+  flex-shrink: 0;
+  border-left: 1px solid #e5e7eb;
+  height: 100%;
+}
+.str-chat__container {
+  width: 80vw !important;
+  margin-inline: auto;
+}
+
+.str-chat__message-bubble {
+  background-color: var(--str-chat__primary-color) !important;
+  color: white !important;
+}
+.str-chat__message--me .str-chat__message-bubble {
+  background-color: var(--str-chat__secondary-color) !important;
+}
+
+@media (max-width: 768px) {
+  .str-chat-channel-list {
+    display: none;
+  }
+  .str-chat__thread {
+    position: absolute;
+    inset: 0;
+    background: white;
+    z-index: 50;
+  }
+}

@@ -1,0 +1,13 @@
+.auth-logo-itihive-logo>div:first-child {
+  width: 110px !important;
+  height: 110px !important;
+  min-width: 110px !important;
+}
+
+
+
+.auth-logo-itihive-logo span {
+  font-size: 3.5rem !important;
+  line-height: 1 !important;
+}
+
